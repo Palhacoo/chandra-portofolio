@@ -1,0 +1,513 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🔥 FIX BODY (biar ga ketarik tengah & bisa scroll ke bawah) */
+body {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+/* CONTAINER */
+.container {
+  width: 1300px;
+  max-width: 92%;
+  background: #0d0d0d;
+  border-radius: 20px;
+  padding: 60px 70px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.8);
+  margin-bottom: 40px; /* 🔥 jarak antar box */
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* DOT */
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 46.5%;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  background: #ffd600;
+  border-radius: 50%;
+  box-shadow: 0 26px 0 #ffd600;
+  transform: translate(-50%, -50%);
+}
+
+/* LEFT */
+.left {
+  max-width: 45%;
+}
+
+.name-top {
+  color: #ffd600;
+  font-size: 20px;
+  margin-bottom: 25px;
+  letter-spacing: 0.1em;
+  position: relative;
+  top: -30px;
+}
+
+.left h1 {
+  font-size: clamp(6rem, 8.5vw, 8.5rem);
+  line-height: 0.85;
+  font-weight: 800;
+  letter-spacing: -2px;
+  color: #ffffff;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 14px 30px;
+  background: #a52a2a;
+  border-radius: 999px;
+  font-size: 17px;
+  color: #ffffff;
+}
+
+/* RIGHT */
+.right {
+  position: relative;
+  text-align: right;
+  max-width: 55%;
+}
+
+.year {
+  position: absolute;
+  top: -20px;
+  right: 0;
+  font-size: 26px;
+  color: #ffffff;
+  z-index: 999;
+}
+
+
+
+/* 🔥 FIX WRAPPER (biar posisi gambar stabil) */
+.image-wrapper {
+  position: relative;
+  width: 300px;
+  height: 425px;
+}
+
+/* gambar coding (belakang) */
+.img-main {
+  position: absolute;
+  top: 0px;
+  left: -300px;
+
+  width: 300px;
+  height: 425px;
+
+  object-fit: cover;
+  object-position: left;
+
+  border-radius: 0px;
+
+  z-index: 1; /* 🔽 belakang */
+}
+
+/* gambar lo (depan) */
+.img-overlay {
+  position: absolute;
+
+  top: 110px;
+  left: -120px;
+
+  width: 315px;
+  height: 190px;
+
+  object-fit: cover;
+  object-position: center 90%;
+
+  border-radius: 0px;
+
+  z-index: 3; /* 🔥 depan */
+}
+
+/* NAME BOTTOM */
+.name-bottom {
+  position: absolute;
+  bottom: -10px;
+  right: 0;
+  color: #ffd600;
+  font-size: 20px;
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+  margin-top: 100px; /* 🔥 jarak dari hero */
+  position: relative;
+}
+
+.year-about {
+  position: absolute;
+  top: -80px;
+  right: 0;
+  font-size: 26px;
+  color: #ffffff;
+  z-index: 999;
+}
+
+.name-about {
+  color: #ffd600;
+  font-size: 20px;
+  margin-bottom: 25px;
+  letter-spacing: 0.1em;
+  position: relative;
+  top: -80px;
+}
+
+/* IMAGE */
+.about-image img {
+  width: 800px;
+  height: 250px;
+  object-fit: cover;
+  transform: translateY(-50px); /* 🔼 naik */
+  object-position: center 70%; /* 🔥 geser gambar ke bawah */
+  
+}
+
+/* CONTENT */
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 40px;
+
+  align-items: flex-start; /* 🔥 wajib */
+}
+
+/* LEFT TEXT */
+.about-left {
+  width: 50%;
+  color: #dcdcdc;
+  line-height: 1.8;
+  font-size: 18px;
+
+  position: relative; /* 🔥 ini wajib */
+  top: -40px;
+}
+
+/* RIGHT QUOTE */
+.about-right {
+  width: 40%;
+  color: #dcdcdc;
+  left: -60px;
+  font-size: 18px;
+  position: relative;
+  top: -40px;
+}
+
+.quote-icon {
+  position: absolute;
+
+  top: -40px;  /* 🔥 naik ke atas */
+  left: -30px;
+
+  font-size: 60px;
+  color: #ffd600;
+}
+
+.about-right p {
+  margin-top: 0; /* 🔥 penting */
+  line-height: 1.7;
+}
+
+.vertical {
+  position: absolute;
+  right: -40px;
+  top: 70%;
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* 🔥 TEXT VERTICAL */
+.vertical span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  font-size: 40px;
+  font-weight: 800;
+  color: #ffd600;
+
+  line-height: 1.1;
+}
+
+/* container text biar 2 baris */
+.vertical {
+  flex-direction: row;
+}
+
+/* bungkus text */
+.vertical {
+  display: flex;
+}
+
+.vertical span:nth-child(1) {
+  margin-right: -10px;
+}
+
+.vertical::before {
+  content: "";
+  position: absolute; /* 🔥 ini kunci */
+
+  left: 100px;  /* geser kiri/kanan */
+  top: 45%;     /* posisi tengah */
+
+  transform: translateY(-50%);
+
+  width: 3px;
+  height: 280px;
+  background: #ffffff;
+}
+
+/* ================= EDUCATION ================= */
+
+.education {
+  margin-top: 100px; /* 🔥 samain kayak about */
+  position: relative;
+}
+
+/* 🔥 HEADER ATAS (BIAR SAMA KAYAK ABOUT) */
+.year-edu {
+  position: absolute;
+  top: -80px;
+  right: 0;
+  font-size: 26px;
+  color: #ffffff;
+  z-index: 999;
+}
+
+.name-edu {
+  color: #ffd600;
+  font-size: 20px;
+  margin-bottom: 25px;
+  letter-spacing: 0.1em;
+  position: relative;
+  top: -80px;
+}
+
+/* GRID */
+.edu-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-top: -40px; /* 🔥 naik biar sejajar sama about */
+}
+
+/* LEFT */
+.edu-left {
+  width: 50%;
+  
+}
+
+.edu-left h2 {
+  font-size: 64px;
+  font-weight: 300;
+  color: #eaeaea;
+  margin-bottom: 20px;
+}
+
+/* DESC */
+.edu-desc {
+  margin-top: 20px;
+  color: #dcdcdc;
+  font-size: 25px;
+  line-height: 1.6;
+}
+
+/* RIGHT */
+.edu-right {
+  width: 50%;
+  position: relative;
+  top: -30px; /* 🔼 naik */
+
+}
+
+.edu-right h2 {
+  font-size: 59px;
+  font-weight: 100;
+  margin: -40px 0;
+  color: #eaeaea;
+  object-fit: cover;
+  transform: translateX(-0px) translateY(0px);
+}
+
+/* BADGE */
+.badge-red {
+  display: inline-block;
+  background: #8b2d2d;
+  padding: 8px 18px;
+  font-size: 15px;
+  margin-top: 10px;
+  object-fit: cover;
+   color: #fff;
+  transform: translateX(-0px) translateY(5px);
+}
+
+/* PROJECT ITEM */
+.project-item {
+  margin-top: 20px;
+}
+
+.project-item p {
+  margin-top: 10px;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+/* 🔥 IMAGE (BIAR MIRIP ABOUT) */
+.edu-img-top {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transform: translateX(-100px) translateY(-50px);
+  
+}
+
+.edu-img-bottom {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transform: translateX(0px) translateY(100px);
+  filter: brightness(0.7); /* 🔥 bikin gelap */
+}
+
+/* 🔥 VERTICAL POSISI (BIAR SAMA RASA) */
+.education .vertical {
+  position: absolute;
+  right: -40px;
+  top: 80%;
+  transform: translateY(-50%);
+}
+
+/* ================= CONTACT ================= */
+
+.contact {
+  margin-top: 100px; /* 🔥 samain kayak education & about */
+  position: relative;
+}
+
+/* 🔥 HEADER ATAS (SAMA KAYAK EDU) */
+.year-contact {
+  position: absolute;
+  top: -80px;
+  right: 0;
+  font-size: 26px;
+  color: #ffffff;
+  z-index: 999;
+}
+
+.name-contact {
+  color: #ffd600;
+  font-size: 20px;
+  letter-spacing: 0.1em;
+  position: relative;
+  top: -80px;
+}
+
+/* GRID */
+.contact-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  margin-top: -40px; /* 🔥 biar sejajar */
+}
+
+/* LEFT */
+.contact-left {
+  width: 50%;
+}
+
+.contact-left h1 {
+  font-size: 70px;
+  color: #eaeaea;
+  line-height: 1.1;
+  margin-bottom: 40px;
+}
+
+/* LIST */
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ITEM */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* ICON */
+.icon {
+  width: 45px;
+  height: 45px;
+  background: #ffd600;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TEXT */
+.label {
+  color: #ffd600;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.value {
+  color: #dcdcdc;
+  font-size: 15px;
+}
+
+/* RIGHT IMAGE */
+.contact-right {
+  width: 50%;
+  position: relative;
+  top: -30px; /* 🔼 naik dikit biar balance */
+}
+
+.contact-right img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+
+  transform: translateX(-80px) translateY(0px); /* 🔥 geser dikit */
+  border: 2px solid #8a5cff;
+  object-position: center 90%;
+}
+
+/* 🔥 VERTICAL (SAMAIN POSISI) */
+.contact .vertical {
+  position: absolute;
+  right: -40px;
+  top: 70%;
+  transform: translateY(-50%);
+}
